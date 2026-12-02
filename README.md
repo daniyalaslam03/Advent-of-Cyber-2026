@@ -1,47 +1,58 @@
 # Advent of Cyber 2026
 
-My learning journal for [TryHackMe Advent of Cyber 2026](https://tryhackme.com/).
+My hands-on cybersecurity learning journey through **TryHackMe Advent of Cyber 2026**.
 
-This repository documents my progress, key concepts, commands, and lessons learned while completing the daily challenges.
-
-> **Purpose:** demonstrate consistent hands-on learning through clear, original documentation. These notes are written in my own words.
+This repository documents my daily room progress, practical investigations, technical notes, and personal learning reflections. The goal is to record not only what each room covers, but also what I learned, what I already knew, and how the concepts connect to real-world cybersecurity.
 
 ## Progress
 
-| Day | Topic / Room | Status | Write-up |
+| Day | Room | Topics | Status |
 |---|---|---|---|
-| 01 | Add the official room/challenge title | Completed | [Day 01](writeups/day-01.md) |
-| 02 | Add topic when completed | Not started | — |
+| 01 | [Who's Home?](writeups/day-01.md) | Windows user accounts, privileges, Event Viewer, security logs | Completed |
+| 02 | Upcoming | To be added | Not started |
 
-Update this table only when the corresponding challenge is genuinely completed.
-
-## Repository structure
+## Repository Structure
 
 ```text
-advent-of-cyber-2026/
+Advent-of-Cyber-2026/
 ├── README.md
 ├── writeups/
-│   ├── day-01.md
-│   └── day-XX.md
+│   └── day-01.md
 ├── notes/
 │   └── key-concepts.md
-└── screenshots/
-    └── README.md
+├── screenshots/
+│   └── README.md
+└── .gitignore
 ```
 
-## What each write-up contains
+`notes/` and `screenshots/` are planned folders for shared concepts and supporting evidence as the event progresses.
 
-- Challenge name and date completed
-- Objective
-- Tools and commands used
-- Important concepts learned
-- My investigation / solution approach (in my own words)
-- Takeaways and questions to revisit
+## What I’m Tracking
+
+For each room, I aim to document:
+
+- Room overview and learning objectives
+- Tools and techniques used
+- Important commands, event IDs, and terminology
+- Practical investigation steps
+- Answers and flags, where appropriate
+- What I already knew versus what was new
+- Personal reflections and real-world connections
+
+## Learning Goals
+
+- Build practical cybersecurity knowledge through hands-on labs.
+- Improve my understanding of Windows and Linux systems.
+- Learn to investigate security events and suspicious activity.
+- Develop a consistent technical documentation habit.
+- Connect lab exercises with real-world security situations.
 
 ## Disclaimer
 
-This repository is for education and authorized lab environments only. Do not use techniques against systems without explicit permission. I do not publish room flags, answer keys, or content that would spoil challenges for other learners.
+This repository is for educational purposes and documents my own learning. All practical activity is intended to remain within the authorized TryHackMe lab environment.
 
-## Progress principle
+## Progress Updates
 
-I will prioritize understanding and accurate documentation over speed. A day is marked **Completed** only after I have completed the room and written my own notes.
+Room write-ups will be added under [`writeups/`](writeups/) as I complete each day.
+
+**Current progress: 1 room completed.**
