@@ -1,19 +1,12 @@
 # Advent of Cyber 2026
 
-My learning journey through [TryHackMe](https://tryhackme.com/) Advent of Cyber 2026.
+My hands-on cybersecurity learning journey through [TryHackMe Advent of Cyber 2026](https://tryhackme.com/).
 
-This repository documents the rooms I complete, the cybersecurity concepts I learn, and my reflections as I develop my practical security skills. The write-ups focus on learning and understanding rather than sharing challenge solutions.
+This repository contains my daily room write-ups, technical notes, and key takeaways as I work through the event.
 
 ## Progress
 
-| Day | Room title | Write-up | Notes |
+| Day | Room | Write-up | Notes |
 |---|---|---|---|
 | Day 1 | Who's Home? | [Write-up](./writeups/day-01.md) | [Notes](./notes/key-concepts.md) |
 | Day 2 | Password Security | [Write-up](./writeups/day-02.md) | [Notes](./notes/day-02-notes.md) |
-
-## Guidelines
-
-- Document the concepts and skills learned from each room.
-- Include personal reflections and practical takeaways.
-- Do not publish flags, direct answers, or challenge spoilers.
-- Keep room titles as plain text and place links in their own columns.
