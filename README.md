@@ -1,58 +1,19 @@
 # Advent of Cyber 2026
 
-My hands-on cybersecurity learning journey through **TryHackMe Advent of Cyber 2026**.
+My learning journey through [TryHackMe](https://tryhackme.com/) Advent of Cyber 2026.
 
-This repository documents my daily room progress, practical investigations, technical notes, and personal learning reflections. The goal is to record not only what each room covers, but also what I learned, what I already knew, and how the concepts connect to real-world cybersecurity.
+This repository documents the rooms I complete, the cybersecurity concepts I learn, and my reflections as I develop my practical security skills. The write-ups focus on learning and understanding rather than sharing challenge solutions.
 
 ## Progress
 
-| Day | Room | Topics | Status |
+| Day | Room title | Write-up | Notes |
 |---|---|---|---|
-| 01 | [Who's Home?](writeups/day-01.md) | Windows user accounts, privileges, Event Viewer, security logs | Completed |
-| 02 | Upcoming | To be added | Not started |
+| Day 1 | Who's Home? | [Write-up](./writeups/day-01.md) | [Notes](./notes/key-concepts.md) |
+| Day 2 | Password Security | [Write-up](./writeups/day-02.md) | [Notes](./notes/day-02-notes.md) |
 
-## Repository Structure
+## Guidelines
 
-```text
-Advent-of-Cyber-2026/
-├── README.md
-├── writeups/
-│   └── day-01.md
-├── notes/
-│   └── key-concepts.md
-├── screenshots/
-│   └── README.md
-└── .gitignore
-```
-
-`notes/` and `screenshots/` are planned folders for shared concepts and supporting evidence as the event progresses.
-
-## What I’m Tracking
-
-For each room, I aim to document:
-
-- Room overview and learning objectives
-- Tools and techniques used
-- Important commands, event IDs, and terminology
-- Practical investigation steps
-- Answers and flags, where appropriate
-- What I already knew versus what was new
-- Personal reflections and real-world connections
-
-## Learning Goals
-
-- Build practical cybersecurity knowledge through hands-on labs.
-- Improve my understanding of Windows and Linux systems.
-- Learn to investigate security events and suspicious activity.
-- Develop a consistent technical documentation habit.
-- Connect lab exercises with real-world security situations.
-
-## Disclaimer
-
-This repository is for educational purposes and documents my own learning. All practical activity is intended to remain within the authorized TryHackMe lab environment.
-
-## Progress Updates
-
-Room write-ups will be added under [`writeups/`](writeups/) as I complete each day.
-
-**Current progress: 1 room completed.**
+- Document the concepts and skills learned from each room.
+- Include personal reflections and practical takeaways.
+- Do not publish flags, direct answers, or challenge spoilers.
+- Keep room titles as plain text and place links in their own columns.
