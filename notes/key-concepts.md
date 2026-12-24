@@ -76,4 +76,32 @@ Do not decide that an account is malicious based only on its name. Correlate acc
 
 ---
 
-*Add new concepts under the relevant day as the Advent of Cyber journey continues.*
+
+## Days 5–23 — Concept index
+
+The following day-specific notes expand these topics into quick-reference material:
+
+| Day | Core concepts |
+|---|---|
+| Day 5 | OSINT, robots.txt, document metadata, username correlation |
+| Day 6 | LLMs, next-token prediction, transformers, hallucinations, AI-assisted analysis |
+| Day 7 | HTML, CSS, JavaScript, URLs, HTTP requests and responses |
+| Day 8 | Gobuster, directory enumeration, exposed configuration, access control |
+| Day 9 | IDOR, object-level authorisation, access-control testing |
+| Day 10 | SQL injection, authentication bypass, parameterised queries |
+| Day 11 | Direct prompt injection, system prompts, LLM application security |
+| Day 12 | Race conditions, TOCTOU, atomic operations, concurrency controls |
+| Day 13 | SIEM, event collection, detection rules, alert triage |
+| Day 14 | Malware categories, information stealers, password managers, MFA |
+| Day 15 | Packets, PCAP, Wireshark, display filters, stream analysis |
+| Day 16 | SSH, brute-force patterns, Linux authentication logs, detection |
+| Day 17 | Magic bytes, file repair, ExifTool, strings, binwalk, evidence handling |
+| Day 18 | Living Off the Land, LOLBAS, Sysmon, PowerShell, persistence |
+| Day 19 | Authorisation, scope, rules of engagement, stop conditions, findings |
+| Day 20 | Nmap, service detection, TCP/UDP ports, port knocking |
+| Day 21 | Linux privilege escalation, SUID, sudo, CVE-2025-32463 |
+| Day 22 | Indirect prompt injection, untrusted content, tool permissions |
+| Day 23 | AWS IAM, role assumption, S3, Lambda, least privilege, CloudTrail |
+
+Each day has a dedicated notes file in `notes/` and a corresponding write-up in `writeups/`. The day-specific notes are the primary quick-reference source for Days 5–23; this page acts as the cross-room index.
+
